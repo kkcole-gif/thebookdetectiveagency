@@ -34,7 +34,7 @@ Propagation takes minutes to a day. Verify with https://dnschecker.org.
 
 ## Before launch
 - Replace `YOUR-STORE.lemonsqueezy.com/checkout/buy/PRODUCT-ID` with the real checkout link.
-- Replace `[YOUR-TAG]` with the Associates tag in every file at once: `sed -i 's/\[YOUR-TAG\]/yourtag-20/g' index.html supplies.html`
+- Replace `theoffload-20` with the Associates tag in every file at once: `sed -i 's/\[YOUR-TAG\]/yourtag-20/g' index.html supplies.html`
 - Put the binder photograph in assets/ and swap the placeholder box in the kit section for it.
 - Fill the bracketed paragraph on story.html and swap the photograph placeholder for a real one in assets/.
 - Set up hello@thebookdetectiveagency.com (Google Workspace or the registrar's email forwarding).
