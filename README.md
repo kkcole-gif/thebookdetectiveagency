@@ -37,7 +37,7 @@ Propagation takes minutes to a day. Verify with https://dnschecker.org.
 - Replace `theoffload-20` with the Associates tag in every file at once: `sed -i 's/\[YOUR-TAG\]/yourtag-20/g' index.html supplies.html`
 - Put the binder photograph in assets/ and swap the placeholder box in the kit section for it.
 - Fill the bracketed paragraph on story.html and swap the photograph placeholder for a real one in assets/.
-- Set up hello@thebookdetectiveagency.com (Google Workspace or the registrar's email forwarding).
+- Set up hi@the-offload.com (Google Workspace or the registrar's email forwarding).
 
 ## Colors and type
 Teal 1F5F68, Red C8402B, Gold B8780F, Violet 5B4A8A, Ink 1C1A16, Cream F6F3EC. Lexend throughout.

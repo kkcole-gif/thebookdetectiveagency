@@ -5,3 +5,8 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:'Lexend',syst
 img{max-width:100%;height:auto}
 a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 @media (max-width:640px){h1{font-size:38px!important}h2{font-size:28px!important}}
+
+/* Tap targets and minimum text size, December 2026 */
+header nav a, footer a { display: inline-block; padding: 12px 0; }
+header nav { row-gap: 0 !important; }
+.tag, .meta { font-size: 13px !important; }
